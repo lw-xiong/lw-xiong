@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=4" width="100%" alt="Alexander Davin Kristanto" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=5" width="100%" alt="Alexander Davin Kristanto" />
 
 <br/>
 
@@ -58,6 +58,6 @@ make it work  →  make it small  →  make it fast
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/footer.svg?v=3" width="100%" alt="make it work, make it small, make it fast" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/footer.svg?v=4" width="100%" alt="make it work, make it small, make it fast" />
 
 <div align="center"><sub>© 2026 Alexander Davin Kristanto · 李文雄</sub></div>
