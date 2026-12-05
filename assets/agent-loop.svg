@@ -24,33 +24,28 @@
   <rect x="245.0" y="70.0" width="170" height="48" rx="9" fill="none" stroke="#22D3EE" stroke-width="1.6" opacity="0.15">
     <animate attributeName="opacity" values="0.15;1;0.15" dur="6s" begin="-3.0s" repeatCount="indefinite"/>
   </rect>
-  <text x="330" y="92" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">GOAL</text>
-  <text x="330" y="134.0" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11.5" fill="#5E7A9C">what winning means</text>
+  <text x="330" y="100" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">GOAL</text>
 </g>
 <g>
   <rect x="785.0" y="70.0" width="170" height="48" rx="9" fill="#0F2238" stroke="#1E3A5F" stroke-width="1.2"/>
   <rect x="785.0" y="70.0" width="170" height="48" rx="9" fill="none" stroke="#22D3EE" stroke-width="1.6" opacity="0.15">
     <animate attributeName="opacity" values="0.15;1;0.15" dur="6s" begin="-0.48s" repeatCount="indefinite"/>
   </rect>
-  <text x="870" y="92" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">ACT</text>
-  <text x="870" y="134.0" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11.5" fill="#5E7A9C">do the thing</text>
+  <text x="870" y="100" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">ACT</text>
 </g>
 <g>
   <rect x="785.0" y="172.0" width="170" height="48" rx="9" fill="#0F2238" stroke="#1E3A5F" stroke-width="1.2"/>
   <rect x="785.0" y="172.0" width="170" height="48" rx="9" fill="none" stroke="#22D3EE" stroke-width="1.6" opacity="0.15">
     <animate attributeName="opacity" values="0.15;1;0.15" dur="6s" begin="0.0s" repeatCount="indefinite"/>
   </rect>
-  <text x="870" y="194" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">OBSERVE</text>
-  <text x="870" y="236.0" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11.5" fill="#5E7A9C">read what happened</text>
+  <text x="870" y="202" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">OBSERVE</text>
 </g>
 <g>
   <rect x="245.0" y="172.0" width="170" height="48" rx="9" fill="#0F2238" stroke="#1E3A5F" stroke-width="1.2"/>
   <rect x="245.0" y="172.0" width="170" height="48" rx="9" fill="none" stroke="#22D3EE" stroke-width="1.6" opacity="0.15">
     <animate attributeName="opacity" values="0.15;1;0.15" dur="6s" begin="2.52s" repeatCount="indefinite"/>
   </rect>
-  <text x="330" y="194" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">PERSIST</text>
-  <text x="330" y="236.0" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11.5" fill="#5E7A9C">write it down</text>
+  <text x="330" y="202" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#E6F1FF">PERSIST</text>
 </g>
-<text x="600" y="150" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="15" fill="#7DD3FC" opacity="0.9">the loop</text>
-<text x="600" y="170" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#5E7A9C">goes around again</text>
+<text x="600" y="150" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono',monospace" font-size="15" letter-spacing="2" fill="#7DD3FC" opacity="0.9">the loop</text>
 </svg>

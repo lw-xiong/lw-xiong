@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=3" width="100%" alt="Alexander Davin Kristanto" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=4" width="100%" alt="Alexander Davin Kristanto" />
 
 <br/>
 
@@ -37,11 +37,7 @@ make it work  →  make it small  →  make it fast
 
 ## 🛰️ `agent.lab`
 
-The current obsession: a loop that sets a goal, acts, reads what happened, and
-writes it down — then goes around again. Silica gives it a desktop to live on,
-9router-go gives it speed, the harness gives it memory.
-
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/agent-loop.svg?v=1" width="100%" alt="The agent loop: goal, act, observe, persist, repeat" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/agent-loop.svg?v=2" width="100%" alt="The agent loop: goal, act, observe, persist, repeat" />
 
 <img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=2" width="100%" alt="" />
 
@@ -59,6 +55,8 @@ writes it down — then goes around again. Silica gives it a desktop to live on,
 <div align="center">
   <img src="https://github-readme-stats-one-bice.vercel.app/api?username=lw-xiong&show_icons=true&include_all_commits=true&count_private=true&title_color=38BDF8&text_color=E6F1FF&icon_color=22D3EE&bg_color=0A1424&border_color=1E3A5F" alt="GitHub stats for lw-xiong" />
 </div>
+
+<br/>
 
 <img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/footer.svg?v=3" width="100%" alt="make it work, make it small, make it fast" />
 
