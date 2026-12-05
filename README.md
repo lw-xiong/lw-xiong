@@ -47,7 +47,7 @@ make it work  →  make it small  →  make it fast
 <img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=1" width="100%" alt="" />
 
 <div align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=lw-xiong&show_icons=true&theme=material-palenight&include_all_commits=true&count_private=true" alt="GitHub stats for lw-xiong" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=lw-xiong&show_icons=true&include_all_commits=true&count_private=true&title_color=38BDF8&text_color=E6F1FF&icon_color=22D3EE&bg_color=0A1424&border_color=1E3A5F" alt="GitHub stats for lw-xiong" />
 </div>
 
 <img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/footer.svg?v=1" width="100%" alt="make it work, make it small, make it fast" />
