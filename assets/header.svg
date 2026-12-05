@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Alexander Davin Kristanto">
+<title>Alexander Davin Kristanto</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0A1424"/><stop offset="0.6" stop-color="#0D1D33"/><stop offset="1" stop-color="#112943"/>
+  </linearGradient>
+  <radialGradient id="horizon" cx="0.5" cy="1" r="0.9">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0.22"/><stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.05"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.85"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="340" fill="url(#bg)"/>
+<rect width="1200" height="340" fill="url(#horizon)"/>
+<circle cx="392" cy="51" r="1.2" fill="#BFE3FF" opacity="0.19"/>
+<circle cx="642" cy="124" r="0.5" fill="#BFE3FF" opacity="0.43"/>
+<circle cx="54" cy="147" r="0.5" fill="#BFE3FF" opacity="0.2"/>
+<circle cx="511" cy="281" r="0.5" fill="#BFE3FF" opacity="0.27"/>
+<circle cx="750" cy="322" r="1.1" fill="#BFE3FF" opacity="0.37"/>
+<circle cx="1162" cy="16" r="1.4" fill="#BFE3FF" opacity="0.31"/>
+<circle cx="180" cy="40" r="0.8" fill="#BFE3FF" opacity="0.6"/>
+<circle cx="223" cy="198" r="1.2" fill="#BFE3FF" opacity="0.35"/>
+<circle cx="656" cy="21" r="0.5" fill="#BFE3FF" opacity="0.26"/>
+<circle cx="813" cy="145" r="0.8" fill="#BFE3FF" opacity="0.47"/>
+<circle cx="545" cy="102" r="1.4" fill="#BFE3FF" opacity="0.53"/>
+<circle cx="298" cy="195" r="1.0" fill="#BFE3FF" opacity="0.63"/>
+<circle cx="871" cy="98" r="1.6" fill="#BFE3FF" opacity="0.21"/>
+<circle cx="503" cy="257" r="0.6" fill="#BFE3FF" opacity="0.42"/>
+<circle cx="56" cy="227" r="1.3" fill="#BFE3FF" opacity="0.47"/>
+<circle cx="1043" cy="107" r="1.2" fill="#BFE3FF" opacity="0.48"/>
+<circle cx="694" cy="155" r="1.4" fill="#BFE3FF" opacity="0.67"/>
+<circle cx="569" cy="226" r="0.5" fill="#BFE3FF" opacity="0.54"/>
+<circle cx="774" cy="338" r="1.4" fill="#BFE3FF" opacity="0.31"/>
+<circle cx="465" cy="227" r="0.4" fill="#BFE3FF" opacity="0.4"/>
+<circle cx="208" cy="40" r="0.5" fill="#BFE3FF" opacity="0.57"/>
+<circle cx="163" cy="84" r="0.9" fill="#BFE3FF" opacity="0.63"/>
+<circle cx="105" cy="153" r="1.1" fill="#BFE3FF" opacity="0.64"/>
+<circle cx="977" cy="294" r="0.7" fill="#BFE3FF" opacity="0.38"/>
+<circle cx="433" cy="301" r="1.5" fill="#BFE3FF" opacity="0.23"/>
+<circle cx="218" cy="79" r="0.7" fill="#BFE3FF" opacity="0.42"/>
+<circle cx="705" cy="89" r="0.4" fill="#BFE3FF" opacity="0.38"/>
+<circle cx="446" cy="193" r="1.5" fill="#BFE3FF" opacity="0.53"/>
+<circle cx="618" cy="210" r="1.2" fill="#BFE3FF" opacity="0.18"/>
+<circle cx="1071" cy="265" r="1.4" fill="#BFE3FF" opacity="0.59"/>
+<circle cx="473" cy="136" r="0.5" fill="#BFE3FF" opacity="0.5"/>
+<circle cx="83" cy="23" r="0.7" fill="#BFE3FF" opacity="0.24"/>
+<circle cx="411" cy="18" r="0.4" fill="#BFE3FF" opacity="0.23"/>
+<circle cx="130" cy="124" r="0.4" fill="#BFE3FF" opacity="0.63"/>
+<circle cx="735" cy="51" r="0.7" fill="#BFE3FF" opacity="0.34"/>
+<circle cx="440" cy="42" r="1.4" fill="#BFE3FF" opacity="0.7"/>
+<circle cx="560" cy="165" r="0.5" fill="#BFE3FF" opacity="0.21"/>
+<circle cx="414" cy="90" r="1.4" fill="#BFE3FF" opacity="0.24"/>
+<circle cx="37" cy="323" r="1.0" fill="#BFE3FF" opacity="0.23"/>
+<circle cx="651" cy="9" r="1.0" fill="#BFE3FF" opacity="0.69"/>
+<circle cx="1029" cy="237" r="0.7" fill="#BFE3FF" opacity="0.35"/>
+<circle cx="207" cy="262" r="1.0" fill="#BFE3FF" opacity="0.58"/>
+<circle cx="399" cy="76" r="1.4" fill="#BFE3FF" opacity="0.69"/>
+<circle cx="1016" cy="274" r="1.4" fill="#BFE3FF" opacity="0.56"/>
+<circle cx="278" cy="176" r="0.8" fill="#BFE3FF" opacity="0.17"/>
+<circle cx="43" cy="95" r="0.7" fill="#BFE3FF" opacity="0.53"/>
+<line x1="0" y1="304" x2="1200" y2="304" stroke="url(#line)" stroke-width="1.5"/>
+<path d="M600 53 L601.98 60.02 L609 62 L601.98 63.98 L600 71 L598.02 63.98 L591 62 L598.02 60.02 Z" fill="#22D3EE" opacity="0.95"/>
+<path d="M170 113 L171.1 116.9 L175 118 L171.1 119.1 L170 123 L168.9 119.1 L165 118 L168.9 116.9 Z" fill="#38BDF8" opacity="0.6"/>
+<path d="M1010 90 L1011.32 94.68 L1016 96 L1011.32 97.32 L1010 102 L1008.68 97.32 L1004 96 L1008.68 94.68 Z" fill="#38BDF8" opacity="0.65"/>
+<path d="M330 66 L330.88 69.12 L334 70 L330.88 70.88 L330 74 L329.12 70.88 L326 70 L329.12 69.12 Z" fill="#BFE3FF" opacity="0.5"/>
+<path d="M880 146 L880.88 149.12 L884 150 L880.88 150.88 L880 154 L879.12 150.88 L876 150 L879.12 149.12 Z" fill="#BFE3FF" opacity="0.5"/>
+<text x="600" y="150" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="0.5" fill="#E6F1FF">Alexander Davin Kristanto</text>
+<text x="600" y="200" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="500" fill="#9DB4D0">李文雄 · G.O.A.T</text>
+<text x="600" y="258" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',monospace" font-size="19" fill="#7DD3FC">undergrad · ai · builds small zero-dependency things</text>
+</svg>
