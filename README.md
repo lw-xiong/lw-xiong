@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=1" width="100%" alt="Alexander Davin Kristanto" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=2" width="100%" alt="Alexander Davin Kristanto" />
 
 <br/>
 
@@ -11,12 +11,13 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=1" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=2" width="100%" alt="" />
 
 ## 🌌 `about`
 
 Undergrad at Zhejiang University of Science and Technology, majoring in AI.
-I build small, zero-dependency tools and desktop software.
+I build small, zero-dependency tools and desktop software — lately I'm
+teaching agents to run the desktop they live on.
 
 ```text
 make it work  →  make it small  →  make it fast
@@ -26,14 +27,14 @@ make it work  →  make it small  →  make it fast
 
 **Open to:** collaborating on desktop tooling
 
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=1" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=2" width="100%" alt="" />
 
 ## 🛠️ `stack`
 
 <img src="https://skillicons.dev/icons?i=rust,go,python,kotlin,bash&theme=dark" alt="languages" /><br/>
 <img src="https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark" alt="tools" />
 
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=1" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=2" width="100%" alt="" />
 
 ## 🚀 `projects`
 
@@ -44,12 +45,12 @@ make it work  →  make it small  →  make it fast
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=1" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=2" width="100%" alt="" />
 
 <div align="center">
   <img src="https://github-readme-stats-one-bice.vercel.app/api?username=lw-xiong&show_icons=true&include_all_commits=true&count_private=true&title_color=38BDF8&text_color=E6F1FF&icon_color=22D3EE&bg_color=0A1424&border_color=1E3A5F" alt="GitHub stats for lw-xiong" />
 </div>
 
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/footer.svg?v=1" width="100%" alt="make it work, make it small, make it fast" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/footer.svg?v=2" width="100%" alt="make it work, make it small, make it fast" />
 
 <div align="center"><sub>© 2026 Alexander Davin Kristanto · 李文雄</sub></div>

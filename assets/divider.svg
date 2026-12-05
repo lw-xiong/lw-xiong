@@ -6,5 +6,8 @@
 </defs>
 <line x1="120" y1="18.0" x2="560" y2="18.0" stroke="url(#dl)" stroke-width="1.4"/>
 <line x1="640" y1="18.0" x2="1080" y2="18.0" stroke="url(#dl)" stroke-width="1.4"/>
-<path d="M600 11.0 L601.54 16.46 L607 18.0 L601.54 19.54 L600 25.0 L598.46 19.54 L593 18.0 L598.46 16.46 Z" fill="#22D3EE" opacity="0.95"/>
+<g>
+  <path d="M600 11.0 L601.54 16.46 L607 18.0 L601.54 19.54 L600 25.0 L598.46 19.54 L593 18.0 L598.46 16.46 Z" fill="#22D3EE" opacity="0.95"></path>
+  <animateTransform attributeName="transform" type="rotate" additive="sum" from="0 600 18.0" to="360 600 18.0" dur="12s" repeatCount="indefinite"/>
+</g>
 </svg>
