@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=5" width="100%" alt="Alexander Davin Kristanto" />
+<img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/header.svg?v=6" width="100%" alt="Alexander Davin Kristanto" />
 
 <br/>
 
