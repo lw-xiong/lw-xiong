@@ -15,7 +15,7 @@ Undergrad at Zhejiang University of Science and Technology majoring in AI. I bui
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lw-xiong&show_icons=true&theme=material-palenight&include_all_commits=true&count_private=true" alt="GitHub stats for lw-xiong" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=lw-xiong&show_icons=true&theme=material-palenight&include_all_commits=true&count_private=true" alt="GitHub stats for lw-xiong" />
 </p>
 
 
