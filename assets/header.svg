@@ -199,8 +199,6 @@
   </polygon>
 </g>
 <rect width="1200" height="380" filter="url(#grain)" opacity="0.55"/>
-<line x1="88" y1="64" x2="88" y2="166" stroke="#1E3A5F" stroke-width="1"/>
-<line x1="52" y1="88" x2="52" y2="162" stroke="#1E3A5F" stroke-width="1"/>
 <text x="88" y="82" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="24" fill="#9DB4D0" text-anchor="middle">李</text>
 <text x="88" y="116" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="24" fill="#9DB4D0" text-anchor="middle">文</text>
 <text x="88" y="150" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="24" fill="#9DB4D0" text-anchor="middle">雄</text>
