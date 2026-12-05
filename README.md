@@ -16,8 +16,7 @@
 ## 🌌 `about`
 
 Undergrad at Zhejiang University of Science and Technology, majoring in AI.
-I build small, zero-dependency tools and desktop software — lately I'm
-teaching agents to run the desktop they live on.
+I build small, zero-dependency tools and desktop software.
 
 ```text
 make it work  →  make it small  →  make it fast
