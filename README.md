@@ -30,8 +30,8 @@ make it work  →  make it small  →  make it fast
 
 ## 🔭 `stack`
 
-<img src="https://skillicons.dev/icons?i=rust,go,python,kotlin,bash,typescript,javascript,html,css&theme=dark" alt="languages" /><br/>
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark" alt="tools" />
+<img src="https://skillicons.dev/icons?i=rust,go,python,kotlin,bash,typescript,javascript,html,css,svelte,ruby,powershell,c&theme=dark" alt="languages" /><br/>
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,docker&theme=dark" alt="tools" />
 
 <img src="https://raw.githubusercontent.com/lw-xiong/lw-xiong/main/assets/divider.svg?v=2" width="100%" alt="" />
 
