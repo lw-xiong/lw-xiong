@@ -15,7 +15,7 @@
 
 ## 🌌 `about`
 
-Undergrad at Zhejiang University of Science and Technology, majoring in AI.
+Undergrad Freshman at Zhejiang University of Science and Technology, majoring in AI.
 I build small, zero-dependency tools and desktop software.
 
 ```text
