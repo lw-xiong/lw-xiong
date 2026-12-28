@@ -16,7 +16,7 @@
 ## 🌌 `about`
 
 Undergrad Freshman at Zhejiang University of Science and Technology, majoring in AI.
-I build small, zero-dependency tools and desktop software.
+I build small, zero-dependency tools and desktop software — Rust knowledge bases, Go LLM routing, self-hosted AI agents.
 
 ```text
 make it work  →  make it small  →  make it fast
@@ -45,8 +45,12 @@ make it work  →  make it small  →  make it fast
 
 | | |
 |:--|:--|
-| [**Silica**](https://github.com/lw-xiong/Silica) | Desktop shell / app framework in Rust. |
-| [**9router-go**](https://github.com/luqman-v1/9router-go) | High-performance URL router in Go. |
+| [**Silica**](https://github.com/lw-xiong/Silica) | Native Rust/GPUI knowledge base — opens Obsidian vaults unchanged. |
+| [**9router-go**](https://github.com/luqman-v1/9router-go) | Single-binary Go LLM gateway — 150+ AI providers, auto-fallback. |
+| [**Raphael**](https://github.com/lw-xiong/raphael-agent) | Open-source AI agent framework that runs on your own machine. |
+| [**pycalc-pro**](https://github.com/lw-xiong/pycalc-pro) | Python math engine for AI — arithmetic, physics, units, sequences. |
+| [**Silica Android**](https://github.com/lw-xiong/silica-android) | Native Android vault client for Silica — LAN Direct sync, no cloud. |
+| [**TingDongLe**](https://github.com/lw-xiong/TingDongLe) | Chinese university PDFs → clean Markdown for LLM input. |
 
 <br/>
 
