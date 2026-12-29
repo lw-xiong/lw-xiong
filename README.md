@@ -51,6 +51,7 @@ make it work  →  make it small  →  make it fast
 | [**pycalc-pro**](https://github.com/lw-xiong/pycalc-pro) | Python math engine for AI — arithmetic, physics, units, sequences. |
 | [**Silica Android**](https://github.com/lw-xiong/silica-android) | Native Android vault client for Silica — LAN Direct sync, no cloud. |
 | [**TingDongLe**](https://github.com/lw-xiong/TingDongLe) | Chinese university PDFs → clean Markdown for LLM input. |
+| [**Blood Anything**](https://github.com/lw-xiong/blood-anything) | Port code to Blood — verified with recorded replays, held-out fuzzing, mutation tests, and MCP. |
 
 <br/>
 
