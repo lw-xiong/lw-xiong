@@ -11,6 +11,8 @@ REPOS = {
     "blood-anything": "lw-xiong/blood-anything",
     "pycalc-pro": "lw-xiong/pycalc-pro",
     "TingDongLe": "lw-xiong/TingDongLe",
+    "SPLAT-GS": "lw-xiong/splat-gs",
+    "raphael-agent": "lw-xiong/raphael-agent",
 }
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -31,7 +33,7 @@ def stars():
 def patch_bento(path: pathlib.Path, s: dict):
     text = path.read_text()
     text = re.sub(r"★ \d+(?= · HOL)", f"★ {s['blood-anything']}", text, count=1)
-    seq = iter([s["Silica"], s["pycalc-pro"], s["TingDongLe"]])
+    seq = iter([s["Silica"], s["pycalc-pro"], s["TingDongLe"], s["raphael-agent"], s["SPLAT-GS"]])
     text = re.sub(r"★ (\d+)(?!\d| · HOL)", lambda m: f"★ {next(seq)}", text)
     path.write_text(text)
 
