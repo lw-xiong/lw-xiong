@@ -58,15 +58,6 @@
 
 <br />
 
-## Stack by Purpose
-
-- **Languages:** Go, Rust, Python, C++, TypeScript/JavaScript, Kotlin, SQL, Bash/AWK (plus Ruby, Java, C, Lua, Perl via cross-language tooling)
-- **Backend & Proxy Infra:** Go gateways, PostgreSQL/SQLite migrations, observability & log rotation, credential/PII redaction, allocation profiling
-- **AI & Agent Tooling:** MCP servers, golden-set eval runners, local OpenAI-compatible endpoints, LLM PDF/OCR & porting pipelines
-- **Desktop, Mobile & Compute:** GPUI native desktop apps, zero-dependency Kotlin Android clients with LAN sync, C++/Numba/GPU compute layers
-
-<br />
-
 ## Currently
 
 - Shipping proxy gateway reliability, observability, and eval tooling on **`9router-go`**.
