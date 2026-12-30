@@ -6,8 +6,8 @@
 
 <p align="center">
   <strong>Polyglot software &amp; AI infrastructure engineer.</strong><br />
-  Shipping developer tooling, high-performance gateways, native apps, and agent workflows<br />
-  across <strong>Go, Rust, Python, C++, TypeScript, and Kotlin</strong>.
+  Shipping <strong>Silica</strong> (native Obsidian alternative in Rust, 35★), maintaining <strong>9router-go</strong>,<br />
+  and building <strong>pycalc-pro</strong> &amp; <strong>TingDongLe</strong> — fast, zero-dependency tools in <strong>Go, Rust, Python, C++, TypeScript, Kotlin</strong>.
 </p>
 
 <p align="center">
@@ -40,13 +40,6 @@
 </div>
 
 <br />
-
-| Project | What it does | Why it matters (measured) | Stack |
-| :--- | :--- | :--- | :--- |
-| **[Silica](https://github.com/lw-xiong/Silica)** | Native Obsidian alternative opening existing vaults unchanged directly from disk, paired with a LAN-synced Android companion. | `~10 ms` search across 20k notes · `1,008 / 1,009` Obsidian corpus match · all 652 CommonMark specs · **2 MCP servers**. | Rust, GPUI, Kotlin, MCP |
-| **[blood-anything](https://github.com/lw-xiong/blood-anything)** | Deterministic record, generate, mutate, and gate toolkit for AI-assisted cross-language porting into Blood. | Listed in `awesome-blood` · **HOL score 92/100** · supports **13 languages** out of the box (Python, JS/TS, Go, C/C++, Rust, Ruby, Java, Bash, Lua, Perl, AWK). | Multi-lang, CLI, MCP |
-| **[pycalc-pro](https://github.com/lw-xiong/pycalc-pro)** | High-performance math and physics compute engine designed to give small AI models reliable calculations. | Published on [PyPI](https://pypi.org/project/pycalc-pro/) · layered **C++ extension** with Python (Numba/NumPy) and optional GPU fallbacks. | Python, C++, GPU, PyPI |
-| **[TingDongLe](https://github.com/lw-xiong/TingDongLe)** | Turns Chinese university PDFs into clean, column-ordered Markdown ready for LLM input. | Single `9.5 MB` binary (no Python, no network) · `<1 s` text PDFs at `~18 MB` RAM · opt-in OCR at `0.57 s/pg`, `89.9%` recall. | Rust, `rusto-rs` OCR |
 
 ## Open-Source & Production Engineering
 
