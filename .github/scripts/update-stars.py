@@ -56,7 +56,7 @@ def main():
     print(s)
     assets = ROOT / "assets"
     for theme in ("dark", "light"):
-        patch_bento(assets / f"projects-bento-{theme}.svg", s)
+        patch_bento(assets / f"projects-bento-v2-{theme}.svg", s)
         patch_neofetch(assets / f"neofetch-{theme}.svg", s)
     patch_readme(ROOT / "README.md", s)
 
