@@ -33,9 +33,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-bento-dark.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-bento-light.svg?v=3" />
-    <img alt="Selected projects bento showcase" src="./assets/projects-bento-dark.svg?v=3" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-bento-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-bento-light.svg?v=4" />
+    <img alt="Selected projects bento showcase" src="./assets/projects-bento-dark.svg?v=4" width="100%" />
   </picture>
 </div>
 
