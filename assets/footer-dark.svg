@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="44" viewBox="0 0 820 44">
+  <defs>
+    <style>
+      text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+    </style>
+    <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#e06c4f" stop-opacity="0"/><stop offset="50%" stop-color="#e06c4f" stop-opacity="0.55"/><stop offset="100%" stop-color="#e06c4f" stop-opacity="0"/></linearGradient>
+    <clipPath id="ft"><rect x="0" y="14" width="820" height="26"/></clipPath>
+  </defs>
+  <line x1="0" y1="8" x2="820" y2="8" stroke="#21262d" stroke-width="1"/>
+  <text x="4" y="30" font-size="12.5">
+    <tspan fill="#3fb950">lw-xiong@github</tspan><tspan fill="#96a1ad">:</tspan><tspan fill="#e06c4f">~</tspan><tspan fill="#96a1ad">$ </tspan><tspan fill="#96a1ad">exit 0  # thanks for scrolling — open an issue or say hi</tspan>
+  </text>
+  <rect x="570" y="19" width="7" height="13" fill="#e06c4f">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <g clip-path="url(#ft)"><rect x="-200" y="14" width="90" height="26" fill="url(#sh)" opacity="0.35"><animate attributeName="x" values="-200;900;900" dur="6s" repeatCount="indefinite"/></rect></g>
+</svg>
