@@ -14,7 +14,7 @@
 <rect x="1" y="1" width="398" height="190" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
 <circle cx="15" cy="22" r="2.2" fill="#bc4c00"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="0.0s" repeatCount="indefinite"/></circle>
 <text x="23" y="25" fill="#bc4c00" font-size="9.2" font-weight="700" letter-spacing="0.6">DESKTOP + ANDROID · MCP</text>
-<text x="383" y="25" text-anchor="end" fill="#424a53" font-size="10.5">★ 35</text>
+<text x="383" y="25" text-anchor="end" fill="#424a53" font-size="10.5">★ 36</text>
 <text x="19" y="53" fill="#1f2328" font-size="21" font-weight="700">Silica</text>
 <text x="19" y="75" fill="#424a53" font-size="11.2">Native Rust Obsidian alternative — opens</text>
 <text x="19" y="91" fill="#424a53" font-size="11.2">your vault unchanged. No Electron.</text>
@@ -32,7 +32,7 @@
 <rect x="421" y="1" width="398" height="190" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
 <circle cx="435" cy="22" r="2.2" fill="#9a6700"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
 <text x="443" y="25" fill="#9a6700" font-size="9.2" font-weight="700" letter-spacing="0.6">CROSS-LANGUAGE PORTING · BLOOD</text>
-<text x="803" y="25" text-anchor="end" fill="#424a53" font-size="10.5">★ 18 · HOL 92/100</text>
+<text x="803" y="25" text-anchor="end" fill="#424a53" font-size="10.5">★ 21 · HOL 92/100</text>
 <text x="439" y="53" fill="#1f2328" font-size="21" font-weight="700">blood-anything</text>
 <text x="439" y="75" fill="#424a53" font-size="11.2">Port any code to Blood via AI rewrites,</text>
 <text x="439" y="91" fill="#424a53" font-size="11.2">recorded, fuzzed &amp; mutation-tested.</text>
@@ -115,7 +115,7 @@
 <rect x="421" y="405" width="398" height="190" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
 <circle cx="435" cy="426" r="2.2" fill="#0e7490"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="2.0s" repeatCount="indefinite"/></circle>
 <text x="443" y="429" fill="#0e7490" font-size="9.2" font-weight="700" letter-spacing="0.6">SPARSE-VIEW 3DGS · PAPER</text>
-<text x="803" y="429" text-anchor="end" fill="#424a53" font-size="10.5">★ 1 · rev 5</text>
+<text x="803" y="429" text-anchor="end" fill="#424a53" font-size="10.5">★ 3 · rev 5</text>
 <text x="439" y="457" fill="#1f2328" font-size="21" font-weight="700">splat-gs</text>
 <text x="439" y="479" fill="#424a53" font-size="11.2">Raise the splat cap from 150k to 650k:</text>
 <text x="439" y="495" fill="#424a53" font-size="11.2">144 paired cells on 8 LLFF scenes.</text>
