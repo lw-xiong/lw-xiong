@@ -47,7 +47,7 @@ def patch_neofetch(path: pathlib.Path, s: dict):
 
 def patch_readme(path: pathlib.Path, s: dict):
     text = path.read_text()
-    text = re.sub(r"(Silica</strong> \(native Obsidian alternative in Rust, )\d+★\(", rf"\g<1>{s['Silica']}★(", text)
+    text = re.sub(r"(Silica</strong> \(native Obsidian alternative in Rust, )\d+★\)", rf"\g<1>{s['Silica']}★)", text)
     path.write_text(text)
 
 

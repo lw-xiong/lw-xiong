@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Polyglot software &amp; AI infrastructure engineer.</strong><br />
-  Shipping <strong>Silica</strong> (native Obsidian alternative in Rust, 35★), maintaining <strong>9router-go</strong>,<br />
+  Shipping <strong>Silica</strong> (native Obsidian alternative in Rust, 36★), maintaining <strong>9router-go</strong>,<br />
   and building <strong>pycalc-pro</strong> &amp; <strong>TingDongLe</strong> — fast, zero-dependency tools in <strong>Go, Rust, Python, C++, TypeScript, Kotlin</strong>.
 </p>
 
